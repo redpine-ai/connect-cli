@@ -68,7 +68,7 @@ that has no `checksums.txt`.
 ## CI
 
 `.github/workflows/ci.yml` runs `test`/`lint`/`build`. `test` and `build` run on a 2-OS
-matrix (`ubuntu-latest`, `macos-latest`) against Go `1.27.1` (also the `go` directive in
+matrix (`ubuntu-latest`, `macos-latest`) against Go `1.27.4` (also the `go` directive in
 `go.mod`); `lint` (staticcheck, pinned) runs ubuntu-only. `.github/workflows/security.yml`
 runs govulncheck, gosec (both pinned) and gitleaks on every PR, on push to `main`, and
 weekly. Run `gofmt -l .` before pushing; CI does not, reviewers will.
