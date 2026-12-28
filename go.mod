@@ -1,6 +1,6 @@
 module github.com/redpine-ai/connect-cli
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/agnivade/levenshtein v1.2.1
